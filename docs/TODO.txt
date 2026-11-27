@@ -25,6 +25,8 @@
 
 			# evtl auch wieder negative...
 
+		# radix(1) = alphabet-upper-and-lower.. ^_^
+
 		# experimental bigint-radix-cast "(10n)1234", again
 
 		# ich wuerde genre meine sehr haeufig genutzte `bytes()`-funktion der `bash` auch hier mit dazu...
